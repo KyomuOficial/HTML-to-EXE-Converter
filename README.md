@@ -1,5 +1,8 @@
 # HTML → EXE Converter
 
+<img width="1370" height="768" alt="image_5250e3c3" src="https://github.com/user-attachments/assets/716aa39e-0a7e-41c9-8467-7823084ec350" />
+
+
 Aplicação desktop moderna e minimalista para converter arquivos HTML em executáveis Windows standalone (.exe).
 
 ## ✨ Funcionalidades
@@ -145,6 +148,9 @@ Use o arquivo `test_sample.html` incluído ou crie seu próprio HTML:
 - **Recursos**: Coloque CSS, JS, imagens na mesma pasta do HTML para serem embutidos automaticamente.
 
 ## 📄 Licença
+
+<img width="1370" height="768" alt="image_32394b99" src="https://github.com/user-attachments/assets/9accdd62-4bf2-4730-a3c2-006ba4ba4b98" />
+
 
 MIT License - Use livremente para projetos pessoais ou comerciais.
 
